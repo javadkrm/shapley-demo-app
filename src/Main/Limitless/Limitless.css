@@ -1,0 +1,36 @@
+.Limitless-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 4rem;
+}
+
+.Limitless-title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem;
+    gap: 2rem;
+
+}
+
+.Limitless-h3 {
+    font-size: 33px;
+    font-weight: 400;
+}
+
+.Limitless-txt {
+    width: 70%;
+    text-align: center;
+    color: #666;
+}
+
+.Limitless-img {
+    width: 1170px;
+    display: flex;
+    align-items: center;
+}
+
+.Limitless-img img{
+    width: 100%;
+}

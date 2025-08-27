@@ -1,0 +1,12 @@
+
+.parent-btn {
+    background: transparent;
+    padding: 1rem;
+    width: 200px;
+    border: 2px solid #fff;
+    margin: .5rem;
+    text-decoration: none;
+    font-weight: 600;
+    color: #fff;
+    font-size: 13px;
+}

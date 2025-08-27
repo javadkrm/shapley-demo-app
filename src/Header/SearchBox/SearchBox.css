@@ -1,0 +1,22 @@
+.SearchBox {
+    width: 25px;
+    height: 25px;
+}
+
+.SearchBox button {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: transparent;
+    border: none;
+}
+
+.SearchBox button i {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

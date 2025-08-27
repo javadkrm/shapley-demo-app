@@ -1,0 +1,30 @@
+.OurProjects-container {
+    background-color: #000;
+}
+
+.OurProjects-title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 8rem 0 3rem;
+}
+
+.OurProjects-h3 {
+    color: #fff;
+    font-size: 33px;
+    font-weight: 400;
+    padding-bottom: 2rem;
+}
+
+.OurProjects-txt {
+    color: #fff;
+}
+
+.OurProjects-images {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+

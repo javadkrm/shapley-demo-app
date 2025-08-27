@@ -1,0 +1,39 @@
+.Portfolio-container {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2rem ;
+    height: 500px;
+    background-color: #d5d1d1;
+}
+
+.Portfolio-img {
+    
+    width: 600px;
+    height: 400px;
+
+}
+
+.Portfolio-texts {
+
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    width: 35%;
+}
+
+.Portfolio-title {
+
+    font-size: 33px;
+    font-weight: 400;
+    margin-bottom: 2rem;
+}
+
+.Portfolio-txt {
+    margin-bottom: 2rem;
+    color: #666;
+    text-align: left;
+    width: 80%;
+    line-height: 24px;
+}

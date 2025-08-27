@@ -1,0 +1,50 @@
+.seo-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2rem ;
+    height: 500px;
+}
+
+.seo-img {
+    
+    width: 600px;
+    height: 400px;
+
+}
+
+.seo-texts {
+
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    width: 35%;
+}
+
+.seo-title {
+
+    font-size: 33px;
+    font-weight: 400;
+    margin-bottom: 2rem;
+}
+
+.seo-txt {
+    margin-bottom: 2rem;
+    color: #666;
+    text-align: left;
+    width: 80%;
+    line-height: 24px;
+}
+
+/* .seo-btn {
+    
+    background: blueviolet;
+    padding: 1rem;
+    width: 200px;
+    border: 2px solid blueviolet;
+    margin: .5rem;
+    text-decoration: none;
+    font-weight: 600;
+    color: #fff;
+    font-size: 13px;
+} */

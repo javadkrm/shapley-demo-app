@@ -1,0 +1,27 @@
+.MainClients-container {
+
+    padding:  4rem;
+    
+}
+
+.MainClients-container h1 {
+
+    font-size: 33px;
+    font-weight: 300;
+    padding-bottom: 4rem;
+}
+
+.clients {
+
+    display: flex;
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.clients img {
+
+    width: 60px;
+    height: 60px;
+}

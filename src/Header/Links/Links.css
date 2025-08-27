@@ -1,0 +1,23 @@
+
+.NavBar-Links {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 75%;
+}
+
+
+.NavBar-Links-item {
+    list-style-type: none;
+}
+
+
+.NavBar-a {
+    text-decoration: none;
+    color: #666;
+}
+
+
+.NavBar-a:hover {
+    color: #000;
+}

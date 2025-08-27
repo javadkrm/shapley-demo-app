@@ -1,0 +1,24 @@
+
+.Customer-img {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.Customer-img img {
+    width: 99px;
+    height: 100px;
+    margin-bottom: 1rem;
+    border-radius: 100%;
+    -webkit-border-radius: 100%;
+    -moz-border-radius: 100%;
+    -ms-border-radius: 100%;
+    -o-border-radius: 100%;
+}
+
+.customer-name {
+
+    width: 100% !important; 
+}
